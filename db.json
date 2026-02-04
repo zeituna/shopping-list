@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "id": "1",
+      "name": "Bread",
+      "quantity": "2 Loaves",
+      "status": "To Buy"
+    },
+    {
+      "name": "Milk",
+      "quantity": "1 Liter",
+      "status": "In Cart",
+      "id": "2"
+    },
+    {
+      "name": "rice",
+      "quantity": "25kg",
+      "status": "In Cart",
+      "id": "j-kHzr9"
+    },
+    {
+      "name": "salt",
+      "quantity": "4pcs",
+      "status": "In Cart",
+      "id": "e0zOMpO"
+    }
+  ]
+}
